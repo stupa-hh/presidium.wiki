@@ -1,4 +1,4 @@
-# Allgemeine Leitlinien
+### Allgemeine Leitlinien
 
 - Nutzung Freier Software und Freier Formate wo möglich
     - Thunderbird statt Outlook
